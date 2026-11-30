@@ -20,8 +20,10 @@
 
 /* Quiet botanical details */
 .opener__inner{z-index:2;overflow:visible;background:#fffaf4f5;max-height:none;padding:clamp(20px,5vh,42px) 18px}.intro-petals{z-index:1}.intro-petals .petal{width:var(--size);height:calc(var(--size)*1.5);background:linear-gradient(145deg,#fff9ed,#dfc2a7 65%,#c79b80);box-shadow:0 1px 2px #a37b5920}.hero__content{flex-wrap:wrap;justify-content:center;max-width:95%}.hero-note{flex-basis:100%;font-size:16px;letter-spacing:1px;color:#765735;margin-top:4px}.card{position:relative;isolation:isolate;padding:55px 18px;overflow:hidden}.card--compact{padding:38px 18px}.card>*:not(.floral-corner){position:relative;z-index:1}.floral-corner{position:absolute;z-index:0;width:115px;height:120px;pointer-events:none;opacity:.35;right:-25px;top:3px;transform:rotate(18deg)}.floral-corner svg{position:absolute}.floral-corner .sprig{width:95px;height:45px;right:18px;top:16px;transform:rotate(-40deg)}.floral-corner .blossom{width:72px;height:72px;right:0;top:44px;animation:flower-breathe 10s ease-in-out infinite alternate}.invitation .floral-corner{right:auto;left:-30px;top:auto;bottom:10px;transform:rotate(185deg);opacity:.27}.signature .floral-corner{top:auto;bottom:-12px;opacity:.32}.greeting{background:radial-gradient(ellipse at top right,#f3e6cf66,transparent 55%)}.invitation{background:radial-gradient(ellipse at bottom left,#ead7b44d,transparent 45%)}.time-panel,.timer{background:linear-gradient(90deg,transparent,#f3eadb80,transparent)}.section-emblem{display:block;width:48px;height:48px;color:#a98a5a;margin:0 auto 16px}.location .route-btn{box-shadow:0 6px 16px #6f523326}.countdown div{background:#fffdf7;border-radius:5px}.footer-rose{width:60px;height:60px;display:block;margin:0 auto 15px;opacity:.85}.footer{background:radial-gradient(ellipse at center,#fcf5e8,#ede0c6)}@keyframes flower-breathe{from{transform:rotate(-4deg) scale(.97)}to{transform:rotate(4deg) scale(1.025)}}@media(max-width:420px){.card{padding:42px 10px}.card--compact{padding:32px 10px}.floral-corner{opacity:.22;width:85px;right:-35px}.hero-note{font-size:14px}.opener__names{margin:15px 0}.opener__rose{height:55px;width:55px}.envelope{margin-bottom:15px}.opener__inner{outline-offset:4px}}@media(max-height:540px){.opener{overflow:auto;align-items:start}.opener__inner{margin:auto}.opener__rose{display:none}}@media(prefers-reduced-motion:reduce){.floral-corner .blossom{animation:none}.intro-petals{display:none}}
-</style><link href="https://fonts.googleapis.com/css2?family=Marck+Script&amp;display=swap" rel="stylesheet"/><noscript><style>.opener{display:none!important}</style></noscript></head>
-<body>
+</style><link href="https://fonts.googleapis.com/css2?family=Marck+Script&amp;display=swap" rel="stylesheet"/><noscript><style>.opener{display:none!important}</style></noscript><style>
+:root{--gold:#a18450;--ink:#493b2b}.card{position:relative}.rsvp-new{padding:66px 30px 60px;background:radial-gradient(ellipse at top,#e9d7b444,transparent 65%),#fffaf0}.arch{max-width:420px;margin:25px auto 0;padding:55px 22px 30px;border:1px solid #b69b6a;border-radius:160px 160px 8px 8px;box-shadow:inset 0 0 0 6px #fffaf0,inset 0 0 0 7px #d7c6a6}.arch svg{width:74px;height:80px;color:#a18450;transform-origin:50% 0;animation:swing 5.2s ease-in-out infinite}@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}.rsvp-new form{display:grid;gap:17px;text-align:left;margin-top:22px}.rsvp-new label{display:grid;gap:7px;font-size:15px}.rsvp-new input,.rsvp-new select{width:100%;padding:13px;border:1px solid #cbb58e;background:#fffdf8;border-radius:5px;color:var(--ink);font:inherit;font-size:16px}.rsvp-new button{width:100%;margin:5px 0 0}.rsvp-new .status{font-size:14px;text-align:center;line-height:1.5;min-height:22px}.music-control{position:fixed;z-index:20;right:16px;top:16px;border:1px solid #b69b6a;border-radius:50%;width:44px;height:44px;background:#fffaf0;color:#765c32;font-size:22px;box-shadow:0 3px 14px #5f452522}.music-control[hidden]{display:none}.progress{position:fixed;top:0;left:0;height:2px;background:#a18450;z-index:25;width:0;pointer-events:none}.hero__content .eventline{margin-top:18px;font-size:18px;letter-spacing:.12em;color:#685337}.hero__content .introline{font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px;color:#685337}@media(prefers-reduced-motion:reduce){.arch svg{animation:none}}
+</style></head>
+<body><div aria-hidden="true" class="progress"></div><button aria-label="Включить или выключить музыку" class="music-control" hidden="" type="button">♫</button><audio id="weddingMusic" loop="" preload="none"></audio>
 <!-- Shared SVG symbols -->
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
 <defs>
@@ -89,7 +91,7 @@
 <svg class="r r2"><use href="#rose"></use></svg>
 <svg class="r r3"><use href="#rose"></use></svg>
 </div>
-<div class="hero__content reveal">
+<div class="hero__content reveal"><p class="introline">Свадебное приглашение</p>
 <div class="date-stack">
 <span>20</span>
 <i></i>
@@ -102,7 +104,7 @@
 <span class="amp">&amp;</span>
 <span class="script">Алина</span>
 </h2>
-<p class="hero-note">20 декабря 2026 · 18:00</p></div>
+<p class="hero-note">20 декабря 2026 · 18:00</p><p class="eventline">20 декабря 2026 · 18:00</p></div>
 <div aria-hidden="true" class="bouquet bouquet--bottom">
 <svg class="leaf l1"><use href="#leafs"></use></svg>
 <svg class="leaf l2"><use href="#leafs"></use></svg>
@@ -162,7 +164,7 @@
 <p class="script family reveal">семья Бадаловых</p>
 </section>
 <!-- RSVP -->
-<footer class="footer"><svg aria-hidden="true" class="footer-rose"><use href="#rose"></use></svg>
+<section class="card rsvp-new"><h3 class="label">Подтвердите присутствие</h3><div class="arch"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 80 90"><path d="M40 0v23m-14 2h28M40 23v34M40 34Q19 49 12 32M40 34Q61 49 68 32M40 44Q25 69 21 48M40 44Q55 69 59 48M12 32v-9M68 32v-9M21 48v-9M59 48v-9M40 57l-5 8 5 8 5-8z"></path><path d="M12 23q-5-8 0-13 5 5 0 13M68 23q-5-8 0-13 5 5 0 13M21 39q-4-7 0-11 4 4 0 11M59 39q-4-7 0-11 4 4 0 11"></path></svg><h2 style="font-size:29px;font-weight:normal">Вы придёте?</h2><p class="text">20 декабря · 18:00</p><form id="guestForm"><label>Имя и фамилия<input autocomplete="name" maxlength="120" name="name" placeholder="Ваше имя и фамилия" required=""/></label><label>Ваш ответ<select name="attendance" required=""><option value="">Выберите ответ</option><option value="yes">Приду с радостью</option><option value="no">Не смогу присутствовать</option></select></label><label id="countLabel">Количество гостей (включая вас)<select name="count"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><button class="btn" type="submit">Отправить ответ</button><p aria-live="polite" class="status" id="guestStatus" role="status"></p></form></div></section><footer class="footer"><svg aria-hidden="true" class="footer-rose"><use href="#rose"></use></svg>
 <p class="script">Имран &amp; Алина</p>
 <p>20 · 12 · 2026</p>
 </footer>
@@ -174,4 +176,14 @@ if('IntersectionObserver' in window){document.documentElement.classList.add('js'
 const target=new Date('2026-12-20T18:00:00+05:00').getTime();
 function tick(){let t=Math.max(0,Math.floor((target-Date.now())/1000));const vals={days:Math.floor(t/86400),hours:Math.floor(t/3600)%24,minutes:Math.floor(t/60)%60,seconds:t%60};for(const k in vals)document.querySelector('[data-unit="'+k+'"]').textContent=String(vals[k]).padStart(2,'0');document.getElementById('countdownDone').hidden=t>0;}
 tick();setInterval(tick,1000);
+</script><script>
+// Вставьте URL опубликованного Apps Script и имя разрешённого музыкального файла.
+const RSVP_URL = '';
+const MUSIC_FILE = '';
+const gf=document.getElementById('guestForm'), gs=document.getElementById('guestStatus');
+gf.attendance.addEventListener('change',()=>{document.getElementById('countLabel').hidden=gf.attendance.value==='no';gf.count.disabled=gf.attendance.value==='no';});
+if(!RSVP_URL)gs.textContent='Приём ответов пока не подключён.';
+gf.addEventListener('submit',async e=>{e.preventDefault();if(!RSVP_URL){gs.textContent='Приём ответов пока не подключён.';return;}const b=gf.querySelector('button');b.disabled=true;gs.textContent='Отправляем…';try{const data=new URLSearchParams({name:gf.elements.name.value,attendance:gf.attendance.value,count:gf.attendance.value==='no'?'0':gf.count.value});const res=await fetch(RSVP_URL,{method:'POST',body:data});const result=await res.json();if(!res.ok||!result.ok)throw Error();gs.textContent='Спасибо! Ваш ответ сохранён.';gf.reset();document.getElementById('countLabel').hidden=false;gf.count.disabled=false;}catch(e){gs.textContent='Не удалось подтвердить сохранение. Попробуйте ещё раз.';}finally{b.disabled=false;}});
+const music=document.getElementById('weddingMusic'), mc=document.querySelector('.music-control');if(MUSIC_FILE){music.src=MUSIC_FILE;music.volume=.5;document.getElementById('openBtn').addEventListener('click',()=>{mc.hidden=false;music.play().catch(()=>{});});mc.addEventListener('click',()=>{if(music.paused)music.play().catch(()=>{});else music.pause();});music.addEventListener('play',()=>mc.textContent='Ⅱ');music.addEventListener('pause',()=>mc.textContent='♫');}
+window.addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;document.querySelector('.progress').style.width=(h>0?100*scrollY/h:0)+'%';},{passive:true});
 </script></body></html>
